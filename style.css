@@ -1,0 +1,81 @@
+.sekuya-regular {
+  font-family: "Sekuya", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Sekuya";
+}
+
+body {
+  min-height: 100vh;
+  width: 100vw;
+  background-color: #ffb7ce;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.bigbox {
+  min-height: 70vh;
+  width: 50vw;
+  border: 2px solid black;
+  background-color: white;
+  border-radius: 0.7rem;
+  box-shadow: 3vh 3vh 10vh black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 2rem;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+.image {
+  height: 20vh;
+  width: auto;
+}
+.text {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: 800;
+}
+.buttons {
+  height: 4rem;
+  width: 40vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5rem;
+}
+.btn1 {
+  height: 3rem;
+  width: 4rem;
+}
+.btn2 {
+  height: 3rem;
+  width: 5rem;
+}
+.yes {
+  height: auto;
+  width: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.text1 {
+  font-size: 5rem;
+}
+.yesgif {
+  height: 50vh;
+  width: 20vw;
+}
+
+.hide {
+  display: none;
+}
+.hide1 {
+  visibility: none;
+}
